@@ -1,0 +1,2391 @@
+{
+ "publisher": "VOXA",
+ "source": "https://voxahq.in",
+ "count": 298,
+ "tools": [
+  {
+   "name": "ChatGPT",
+   "slug": "chatgpt",
+   "url": "https://voxahq.in/tools/chatgpt",
+   "pricing": "Free $0, Go $8, Plus $20, Pro from $100. Free plan: limited context, a few uploads a day.",
+   "free_plan": "limited context, a few uploads a day.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Claude",
+   "slug": "claude",
+   "url": "https://voxahq.in/tools/claude",
+   "pricing": "Free $0, Pro $20 monthly or $17 a month billed yearly, Max $100. Free plan: limited usage every five hours and every week.",
+   "free_plan": "limited usage every five hours and every week.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Gemini",
+   "slug": "gemini",
+   "url": "https://voxahq.in/tools/gemini",
+   "pricing": "AI Plus $4.99 runs Gemini 4 Hydrogen, AI Pro $19.99 or $199.99 a year runs Gemini 4 Neon, Ultra $99.99 or $199.99 runs Gemini 4 Carbon. Free plan runs the lighter Flash-Lite model.",
+   "free_plan": "",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Perplexity",
+   "slug": "perplexity",
+   "url": "https://voxahq.in/tools/perplexity",
+   "pricing": "Pro $20, $17 a month on annual. Free plan: a few Pro searches a day.",
+   "free_plan": "a few Pro searches a day.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "n8n",
+   "slug": "n8n",
+   "url": "https://voxahq.in/tools/n8n",
+   "pricing": "free self-hosted, cloud paid. Bills per execution, not per step.",
+   "free_plan": "",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Zapier",
+   "slug": "zapier",
+   "url": "https://voxahq.in/tools/zapier",
+   "pricing": "Professional from $19.99 a month on annual, Team higher. Free plan: 100 tasks, two-step Zaps.",
+   "free_plan": "100 tasks, two-step Zaps.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "ElevenLabs",
+   "slug": "elevenlabs",
+   "url": "https://voxahq.in/tools/elevenlabs",
+   "pricing": "Starter $6, Creator $22, Pro $99. Free plan: 10,000 credits, no commercial licence.",
+   "free_plan": "10,000 credits, no commercial licence.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Midjourney",
+   "slug": "midjourney",
+   "url": "https://voxahq.in/tools/midjourney",
+   "pricing": "Basic $10, Standard $30, Pro $60. No free plan.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Canva",
+   "slug": "canva",
+   "url": "https://voxahq.in/tools/canva",
+   "pricing": "Pro $18 a month or $144 a year, Business $25. Free plan: 20 AI uses a month.",
+   "free_plan": "20 AI uses a month.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Notion",
+   "slug": "notion",
+   "url": "https://voxahq.in/tools/notion",
+   "pricing": "Plus $10, Business $20 with Notion AI. AI is not on the free plan.",
+   "free_plan": "",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Jasper",
+   "slug": "jasper",
+   "url": "https://voxahq.in/tools/jasper",
+   "pricing": "Pro $59 a month on annual, $69 monthly. No free plan.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Copy.ai",
+   "slug": "copy-ai",
+   "url": "https://voxahq.in/tools/copy-ai",
+   "pricing": "$24 a month on annual, $29 monthly. No free plan, entry tier bundles seats.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Cursor",
+   "slug": "cursor",
+   "url": "https://voxahq.in/tools/cursor",
+   "pricing": "Free $0, Plus $8, Premium $30, Super $100, Ultra $200. Free plan: limited agent and chat requests, no third-party models.",
+   "free_plan": "limited agent and chat requests, no third-party models.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "GitHub Copilot",
+   "slug": "github-copilot",
+   "url": "https://voxahq.in/tools/github-copilot",
+   "pricing": "Free $0, Pro $10, Pro+ $39, Max $100, Business $19, Enterprise $39. Free plan: 2,000 completions a month and a limited chat allowance.",
+   "free_plan": "2,000 completions a month and a limited chat allowance.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Grammarly",
+   "slug": "grammarly",
+   "url": "https://voxahq.in/tools/grammarly",
+   "pricing": "Free $0, Pro $30 monthly or $12 billed yearly. Free plan: 100 AI prompts a month.",
+   "free_plan": "100 AI prompts a month.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Runway",
+   "slug": "runway",
+   "url": "https://voxahq.in/tools/runway",
+   "pricing": "Free $0, Standard $15, Pro $35, Max $95. Free plan: 125 one-time credits, no monthly refill.",
+   "free_plan": "125 one-time credits, no monthly refill.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Suno",
+   "slug": "suno",
+   "url": "https://voxahq.in/tools/suno",
+   "pricing": "Free $0, Pro $10, Premier $30, Platinum $120. Free plan: 50 song credits a day, no downloads.",
+   "free_plan": "50 song credits a day, no downloads.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "HeyGen",
+   "slug": "heygen",
+   "url": "https://voxahq.in/tools/heygen",
+   "pricing": "Free $0, Creator $29, Pro $49, Business $149. Free plan: 3 watermarked videos a month, 1 minute each.",
+   "free_plan": "3 watermarked videos a month, 1 minute each.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Otter.ai",
+   "slug": "otter-ai",
+   "url": "https://voxahq.in/tools/otter-ai",
+   "pricing": "Basic free $0, Pro $16.99 monthly or $8.33 yearly, Business $30. Free plan: 300 transcription minutes a month and 3 lifetime file imports.",
+   "free_plan": "300 transcription minutes a month and 3 lifetime file imports.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Descript",
+   "slug": "descript",
+   "url": "https://voxahq.in/tools/descript",
+   "pricing": "Free $0, Hobbyist $24, Creator $35, Business $65. Free plan: 60 media minutes a month, 720p export.",
+   "free_plan": "60 media minutes a month, 720p export.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Notta",
+   "slug": "notta",
+   "url": "https://voxahq.in/tools/notta",
+   "pricing": "Free $0, Pro $13.49, Business $27.99. Free plan: 120 minutes a month, 3 minutes per conversation.",
+   "free_plan": "120 minutes a month, 3 minutes per conversation.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Synthesia",
+   "slug": "synthesia",
+   "url": "https://voxahq.in/tools/synthesia",
+   "pricing": "Basic free $0, Starter $19 monthly or $14 yearly, Pro $89 monthly or $59 yearly. Free plan: 500 credits a month, watermarked.",
+   "free_plan": "500 credits a month, watermarked.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Leonardo.Ai",
+   "slug": "leonardo-ai",
+   "url": "https://voxahq.in/tools/leonardo-ai",
+   "pricing": "Free $0, Essential $12, Premium $30, Ultimate $60 on yearly billing. Free plan: 150 fast tokens a day, Auto model only.",
+   "free_plan": "150 fast tokens a day, Auto model only.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Ideogram",
+   "slug": "ideogram",
+   "url": "https://voxahq.in/tools/ideogram",
+   "pricing": "Pay as you go from $10 in credits, Plus $20, Pro $60, Max $125, Team $30. No free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Luma AI",
+   "slug": "luma-ai",
+   "url": "https://voxahq.in/tools/luma-ai",
+   "pricing": "Plus $30, Pro $90, Ultra $300. No free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Gamma",
+   "slug": "gamma",
+   "url": "https://voxahq.in/tools/gamma",
+   "pricing": "Free $0, Plus $9, Pro $18, Ultra $90 on yearly billing. Free plan: 400 credits at signup, 10 slides per prompt.",
+   "free_plan": "400 credits at signup, 10 slides per prompt.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Replit",
+   "slug": "replit",
+   "url": "https://voxahq.in/tools/replit",
+   "pricing": "Core $20, Pro $100. No free plan for new builders since November 2026; new accounts get a 3-day Core trial.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Lovable",
+   "slug": "lovable",
+   "url": "https://voxahq.in/tools/lovable",
+   "pricing": "Free $0, Pro $25, Business $50. Free plan: a grant of credits, amount not published.",
+   "free_plan": "a grant of credits, amount not published.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Bolt.new",
+   "slug": "bolt-new",
+   "url": "https://voxahq.in/tools/bolt-new",
+   "pricing": "Free $0, Pro $25, Teams $30. Free plan: 1M tokens a month with a 300K daily cap.",
+   "free_plan": "1M tokens a month with a 300K daily cap.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "v0",
+   "slug": "v0",
+   "url": "https://voxahq.in/tools/v0",
+   "pricing": "Free $0, Plus $30, Business $100. Free plan: 7 messages a day and $5 in one-time credits.",
+   "free_plan": "7 messages a day and $5 in one-time credits.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Grok",
+   "slug": "grok",
+   "url": "https://voxahq.in/tools/grok",
+   "pricing": "Free $0, Plus $8, Premium $30, Super $100, Ultra $200. Free plan: limited Chat, Imagine and Build usage, limits not published.",
+   "free_plan": "limited Chat, Imagine and Build usage, limits not published.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Microsoft Copilot",
+   "slug": "microsoft-copilot",
+   "url": "https://voxahq.in/tools/microsoft-copilot",
+   "pricing": "Free app $0, Microsoft 365 Personal $6.99, Family $12.99, Premium $13.99, Copilot Business add-on from $18. Free plan: the Copilot app, usage limits not published.",
+   "free_plan": "the Copilot app, usage limits not published.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Fireflies.ai",
+   "slug": "fireflies-ai",
+   "url": "https://voxahq.in/tools/fireflies-ai",
+   "pricing": "Free $0, Pro $18 monthly or $10 yearly, Business $29, Enterprise $39. Free plan: unlimited transcription with a footnote limit, limited AI summaries.",
+   "free_plan": "unlimited transcription with a footnote limit, limited AI summaries.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Fathom",
+   "slug": "fathom",
+   "url": "https://voxahq.in/tools/fathom",
+   "pricing": "Free $0, Premium $20 monthly or $16 yearly, Team $19, Business $34. Free plan: unlimited recordings, transcripts and instant AI summaries.",
+   "free_plan": "unlimited recordings, transcripts and instant AI summaries.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "QuillBot",
+   "slug": "quillbot",
+   "url": "https://voxahq.in/tools/quillbot",
+   "pricing": "Free $0, Premium $19.95 monthly or $8.33 yearly. Free plan: paraphrase and humanise 100 words at a time.",
+   "free_plan": "paraphrase and humanise 100 words at a time.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Originality.ai",
+   "slug": "originality-ai",
+   "url": "https://voxahq.in/tools/originality-ai",
+   "pricing": "Free $0 limited, Pro $14.95 monthly or $12.95 yearly, Enterprise $179. Free plan: limited, stated as 100 credits once or 60 credits a day.",
+   "free_plan": "limited, stated as 100 credits once or 60 credits a day.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Adobe Firefly",
+   "slug": "adobe-firefly",
+   "url": "https://voxahq.in/tools/adobe-firefly",
+   "pricing": "Free $0 daily generations, Standard $9.99, Pro $19.99, Pro Plus $49.99, Premium $199.99. Free plan: daily generations, amount not published.",
+   "free_plan": "daily generations, amount not published.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Higgsfield",
+   "slug": "higgsfield",
+   "url": "https://voxahq.in/tools/higgsfield",
+   "pricing": "Free $0, Starter $19, Plus $59, Ultra $129, Business from $65. Free plan: limited use, allowance not published.",
+   "free_plan": "limited use, allowance not published.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "InVideo",
+   "slug": "invideo",
+   "url": "https://voxahq.in/tools/invideo",
+   "pricing": "Starter $20, Plus $60, Max $150. No free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Kling AI",
+   "slug": "kling-ai",
+   "url": "https://voxahq.in/tools/kling-ai",
+   "pricing": "Basic $0, Standard $8.80, Pro $32.56, Premier $181.99, Ultra+ $544.99. Free plan: $0 Basic, no monthly credits listed.",
+   "free_plan": "$0 Basic, no monthly credits listed.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Wispr Flow",
+   "slug": "wispr-flow",
+   "url": "https://voxahq.in/tools/wispr-flow",
+   "pricing": "Free $0, Pro $15, Growth $23 dictation only or $33 with Notetaker. Free plan: limited dictation in any app.",
+   "free_plan": "limited dictation in any app.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Manus",
+   "slug": "manus",
+   "url": "https://voxahq.in/tools/manus",
+   "pricing": "Free $0, Pro $20. Free plan: daily refresh credits capped at 1,500 a month on Manus 2.0 Lite only.",
+   "free_plan": "daily refresh credits capped at 1,500 a month on Manus 2.0 Lite only.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "OpusClip",
+   "slug": "opusclip",
+   "url": "https://voxahq.in/tools/opusclip",
+   "pricing": "Free $0, Starter $15, Pro $29 or $14.50 a month billed yearly, Business custom. Free plan: 60 credits a month, watermark, clips expire after 3 days.",
+   "free_plan": "60 credits a month, watermark, clips expire after 3 days.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Granola",
+   "slug": "granola",
+   "url": "https://voxahq.in/tools/granola",
+   "pricing": "Free $0, Business $14 per user a month, Enterprise from $35. Free plan: 30 days of meeting history.",
+   "free_plan": "30 days of meeting history.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Pika",
+   "slug": "pika",
+   "url": "https://voxahq.in/tools/pika",
+   "pricing": "Free $0 (credit packs only), Starter $10, Creator $35, Fancy $95. Free plan: no monthly credits, no commercial licence.",
+   "free_plan": "no monthly credits, no commercial licence.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Napkin AI",
+   "slug": "napkin-ai",
+   "url": "https://voxahq.in/tools/napkin-ai",
+   "pricing": "Free $0, Plus $9 per person a month, Pro $22. Free plan: 500 AI credits a week.",
+   "free_plan": "500 AI credits a week.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Make",
+   "slug": "make",
+   "url": "https://voxahq.in/tools/make",
+   "pricing": "Free $0, Make Plan $9 a month, Enterprise custom. Free plan: 1,000 credits a month, 2 active scenarios.",
+   "free_plan": "1,000 credits a month, 2 active scenarios.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Mistral",
+   "slug": "mistral",
+   "url": "https://voxahq.in/tools/mistral",
+   "pricing": "Free $0, Pro $14.99, Team $24.99 per user a month, Enterprise custom. Free plan: limited messages, web searches and coding sessions.",
+   "free_plan": "limited messages, web searches and coding sessions.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Recraft",
+   "slug": "recraft",
+   "url": "https://voxahq.in/tools/recraft",
+   "pricing": "Free $0, Basic $10 a month billed yearly, Pro $16, Teams $18 per seat. Free plan: 3 generations per style a day, public images, no commercial use.",
+   "free_plan": "3 generations per style a day, public images, no commercial use.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Fliki",
+   "slug": "fliki",
+   "url": "https://voxahq.in/tools/fliki",
+   "pricing": "Free $0, Standard $28 per user a month, Premium $88, Enterprise custom. Free plan: 3 credits a month, 720p, watermark.",
+   "free_plan": "3 credits a month, 720p, watermark.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Pictory",
+   "slug": "pictory",
+   "url": "https://voxahq.in/tools/pictory",
+   "pricing": "Starter $25 a month billed yearly, Professional $35, Teams $119. No free plan: free trial only.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Murf AI",
+   "slug": "murf-ai",
+   "url": "https://voxahq.in/tools/murf-ai",
+   "pricing": "Free $0, Creator $19 a month, Business $66, Enterprise custom. Free plan: 10 minutes of voice generation, no downloads.",
+   "free_plan": "10 minutes of voice generation, no downloads.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Udio",
+   "slug": "udio",
+   "url": "https://voxahq.in/tools/udio",
+   "pricing": "Free $0, Standard $10 a month, Pro $30. Free plan: 10 credits a day, 3 full-length songs a day.",
+   "free_plan": "10 credits a day, 3 full-length songs a day.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Wordtune",
+   "slug": "wordtune",
+   "url": "https://voxahq.in/tools/wordtune",
+   "pricing": "Free $0, Advanced $6.99, Unlimited $9.99. Free plan: 10 rewrites a day, 3 AI summarizations a month.",
+   "free_plan": "10 rewrites a day, 3 AI summarizations a month.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Sudowrite",
+   "slug": "sudowrite",
+   "url": "https://voxahq.in/tools/sudowrite",
+   "pricing": "Hobby & Student $10, Professional $22, Max $75. No free plan: free trial only.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Devin",
+   "slug": "devin",
+   "url": "https://voxahq.in/tools/devin",
+   "pricing": "Free $0, Pro $20, Teams $80, Enterprise custom. Free plan: light agent quota, unlimited completions.",
+   "free_plan": "light agent quota, unlimited completions.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Writesonic",
+   "slug": "writesonic",
+   "url": "https://voxahq.in/tools/writesonic",
+   "pricing": "Swipe Essentials $79, Pro $199, Scale $399 a month billed annually. No free plan: 7-day trial only.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Krea",
+   "slug": "krea",
+   "url": "https://voxahq.in/tools/krea",
+   "pricing": "Free $0, Basic $9/mo ($5.25 annual), Pro $35/mo ($21 annual), Max $105/mo ($63 annual). Free plan: 100 compute units a day, refilled daily; All video models, limited use.",
+   "free_plan": "100 compute units a day, refilled daily; All video models, limited use.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Photoroom",
+   "slug": "photoroom",
+   "url": "https://voxahq.in/tools/photoroom",
+   "pricing": "Pro $12.99/mo ($7.50 annual), Max $34.99/mo ($20.99 annual), Ultra $99/mo ($82.50 annual). No free plan: free trial only.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "getimg.ai",
+   "slug": "getimg-ai",
+   "url": "https://voxahq.in/tools/getimg-ai",
+   "pricing": "Entry $15/mo, Core $35/mo ($26 annual), Plus $79/mo ($59 annual), Ultra $199/mo ($149 annual). No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "PixVerse",
+   "slug": "pixverse",
+   "url": "https://voxahq.in/tools/pixverse",
+   "pricing": "Free $0, Standard $10/mo ($8 annual), Pro $30/mo ($24 annual), Premium $60/mo ($48 annual). Free plan: 60 initial credits plus 30 daily credits; Video up to 540P.",
+   "free_plan": "60 initial credits plus 30 daily credits; Video up to 540P.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Hailuo AI",
+   "slug": "hailuo",
+   "url": "https://voxahq.in/tools/hailuo",
+   "pricing": "Free $0, Standard $10.50/mo ($8.40 annual), Pro $38/mo ($30.40 annual), Master $89/mo ($71.20 annual). Free plan: One-time free trial credits (amount not stated); No monthly credits on Free.",
+   "free_plan": "One-time free trial credits (amount not stated); No monthly credits on Free.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "VEED",
+   "slug": "veed",
+   "url": "https://voxahq.in/tools/veed",
+   "pricing": "Creator $25/mo ($12 annual), Pro $45/mo ($22 annual). No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Speechify",
+   "slug": "speechify",
+   "url": "https://voxahq.in/tools/speechify",
+   "pricing": "Free $0, Premium $29/mo. Free plan: Listening at up to 1.5x speed; 10 standard voices.",
+   "free_plan": "Listening at up to 1.5x speed; 10 standard voices.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Read AI",
+   "slug": "read-ai",
+   "url": "https://voxahq.in/tools/read-ai",
+   "pricing": "Free $0, Pro $19.75/mo ($15 annual), Enterprise $29.75/mo ($22.50 annual), Enterprise+ $39.75/mo ($29.75 annual). Free plan: 5 meeting transcripts a month; Free tier for meetings and email.",
+   "free_plan": "5 meeting transcripts a month; Free tier for meetings and email.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "tl;dv",
+   "slug": "tldv",
+   "url": "https://voxahq.in/tools/tldv",
+   "pricing": "Free $0, Pro $29/seat/mo ($18 annual), Business $39/seat/mo ($29 annual). Free plan: Unlimited video recordings; Unlimited transcription in 100+ languages.",
+   "free_plan": "Unlimited video recordings; Unlimited transcription in 100+ languages.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Krisp",
+   "slug": "krisp",
+   "url": "https://voxahq.in/tools/krisp",
+   "pricing": "Core $16/mo ($8 annual), Advanced $30/mo ($15 annual). No free plan: No free plan listed: 7-day free trial.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Pitch",
+   "slug": "pitch",
+   "url": "https://voxahq.in/tools/pitch",
+   "pricing": "Free $0, Plus $15/mo ($13 annual), Team $23/mo ($19 annual), Business $30/mo ($25 annual). Free plan: 500 AI credits, one-time (they do not renew); Unlimited presentations.",
+   "free_plan": "500 AI credits, one-time (they do not renew); Unlimited presentations.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Plus AI",
+   "slug": "plus-ai",
+   "url": "https://voxahq.in/tools/plus-ai",
+   "pricing": "Basic $15/mo ($10 annual), Pro $25/mo ($20 annual), Team $40/mo ($30 annual), Max $240/mo ($200 annual). No free plan: 7-day trial with 1,000 AI credits.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Beautiful.ai",
+   "slug": "beautiful-ai",
+   "url": "https://voxahq.in/tools/beautiful-ai",
+   "pricing": "Pro $45/mo ($14.50 annual). No free plan: 14-day free trial.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "HyperWrite",
+   "slug": "hyperwrite",
+   "url": "https://voxahq.in/tools/hyperwrite",
+   "pricing": "Free $0, Premium $19.99/mo ($16 annual), Ultra $44.99/mo ($29 annual). Free plan: Limited monthly credits on the basic AI; Free tier for writing help.",
+   "free_plan": "Limited monthly credits on the basic AI; Free tier for writing help.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "ZeroGPT",
+   "slug": "zerogpt",
+   "url": "https://voxahq.in/tools/zerogpt",
+   "pricing": "Free $0, Pro $14.99/mo ($8.99 annual), Plus $21.99/mo ($13.99 annual), Max $30.99/mo ($19.99 annual). Free plan: 15,000 characters per AI detection; Free forever, no credit card.",
+   "free_plan": "15,000 characters per AI detection; Free forever, no credit card.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Claude Code",
+   "slug": "claude-code",
+   "url": "https://voxahq.in/tools/claude-code",
+   "pricing": "Via Claude Pro $20/mo ($17 annual), Via Claude Max $100/mo, Via Claude Ultra $200/mo, API (pay-as-you-go) Custom. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "OpenAI Codex",
+   "slug": "codex",
+   "url": "https://voxahq.in/tools/codex",
+   "pricing": "Go $8/mo, Plus $20/mo, Pro ($100/$200/$500) $100/mo, API key Custom. Free plan: Free $0: GPT-6 Luna at Standard speed in the desktop app, 'subject to rollout'.; No image generation on Free..",
+   "free_plan": "Free $0: GPT-6 Luna at Standard speed in the desktop app, 'subject to rollout'.; No image generation on Free..",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Zed",
+   "slug": "zed",
+   "url": "https://voxahq.in/tools/zed",
+   "pricing": "Pro $10/mo, Business $30/mo. Free plan: Personal: editor free forever; unlimited use with your own API keys or external agents (Claude Agent, Codex C.",
+   "free_plan": "Personal: editor free forever; unlimited use with your own API keys or external agents (Claude Agent, Codex C.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "JetBrains AI (AI Pro, AI Ultimate)",
+   "slug": "jetbrains-ai",
+   "url": "https://voxahq.in/tools/jetbrains-ai",
+   "pricing": "AI Pro $10/mo ($8.33 annual), AI Ultimate $30/mo ($25 annual). Free plan: AI Free: unlimited AI code completion in JetBrains IDEs; 3 monthly AI credits (1 credit = $1 USD)..",
+   "free_plan": "AI Free: unlimited AI code completion in JetBrains IDEs; 3 monthly AI credits (1 credit = $1 USD)..",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Tabnine",
+   "slug": "tabnine",
+   "url": "https://voxahq.in/tools/tabnine",
+   "pricing": "Enterprise Custom. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Augment Code",
+   "slug": "augment-code",
+   "url": "https://voxahq.in/tools/augment-code",
+   "pricing": "Standard $20/mo, Business $100/mo. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Kiro",
+   "slug": "kiro",
+   "url": "https://voxahq.in/tools/kiro",
+   "pricing": "Pro $20/mo, Pro+ $40/mo, Pro Max $100/mo, Power $200/mo. Free plan: Kiro Free (perpetual): 50 credits per month.; Social-login/Builder ID free users get Claude Sonnet 4.5 and op.",
+   "free_plan": "Kiro Free (perpetual): 50 credits per month.; Social-login/Builder ID free users get Claude Sonnet 4.5 and op.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Warp",
+   "slug": "warp",
+   "url": "https://voxahq.in/tools/warp",
+   "pricing": "Build $20/mo ($18 annual), Max $200/mo ($180 annual), Business $45/mo annual. Free plan: Free $0: limited cloud agents access, limited Warp Drive/collaboration, limited cloud conversation storage.; .",
+   "free_plan": "Free $0: limited cloud agents access, limited Warp Drive/collaboration, limited cloud conversation storage.; .",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Amp",
+   "slug": "amp",
+   "url": "https://voxahq.in/tools/amp",
+   "pricing": "Individual (Megawatt) $20/mo, Gigawatt Custom. Free plan: Hobby: Free; all product features.",
+   "free_plan": "Hobby: Free; all product features.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Kilo Code",
+   "slug": "kilo-code",
+   "url": "https://voxahq.in/tools/kilo-code",
+   "pricing": "Kilo Pass $19/mo, Teams $15/mo. Free plan: Free & open source for individuals: free models via 'Auto Free', local models or BYOK; no hosted credit requi.",
+   "free_plan": "Free & open source for individuals: free models via 'Auto Free', local models or BYOK; no hosted credit requi.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Qodo",
+   "slug": "qodo",
+   "url": "https://voxahq.in/tools/qodo",
+   "pricing": "Pro Team $30/mo. No free plan: a trial only.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Poe",
+   "slug": "poe",
+   "url": "https://voxahq.in/tools/poe",
+   "pricing": "Subscription Custom. Free plan: Non-paying users receive points daily that reset every 24 hours and do not roll over.; Daily point amount not.",
+   "free_plan": "Non-paying users receive points daily that reset every 24 hours and do not roll over.; Daily point amount not.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Character.AI (c.ai+)",
+   "slug": "character-ai",
+   "url": "https://voxahq.in/tools/character-ai",
+   "pricing": "c.ai+ Custom. Free plan: Character.AI states 'It's free to use!' Free limits not published.; Paid plans on the vendor page.",
+   "free_plan": "Character.AI states 'It's free to use!' Free limits not published.; Paid plans on the vendor page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Raycast AI",
+   "slug": "raycast",
+   "url": "https://voxahq.in/tools/raycast",
+   "pricing": "Pro $10/mo ($8 annual), Team $15/mo ($12 annual). Free plan: Raycast Free: launcher free; Raycast Notes included with no note limit (the 5-note limit was lifted in Raycas.",
+   "free_plan": "Raycast Free: launcher free; Raycast Notes included with no note limit (the 5-note limit was lifted in Raycas.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Instinct",
+   "slug": "instinct",
+   "url": "https://voxahq.in/tools/instinct",
+   "pricing": "Instinct Custom. Free plan: Terms \u00a74 (last revised November 17, 2026): 'Instinct is currently available without charge to you.' Instinct .",
+   "free_plan": "Terms \u00a74 (last revised November 17, 2026): 'Instinct is currently available without charge to you.' Instinct .",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Greptile",
+   "slug": "greptile",
+   "url": "https://voxahq.in/tools/greptile",
+   "pricing": "Pro Custom, Enterprise Custom. Free plan: Starter: free for 1 active developer, with 50 free credits per month (a Base review uses 1 credit, Plus 3, Ap.",
+   "free_plan": "Starter: free for 1 active developer, with 50 free credits per month (a Base review uses 1 credit, Plus 3, Ap.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "CodeRabbit",
+   "slug": "coderabbit",
+   "url": "https://voxahq.in/tools/coderabbit",
+   "pricing": "Essentials Custom, Advanced Custom, Enterprise Custom. Free plan: Free plan: 'unlimited public and private repositories, PR summaries, and reviews in the VS Code extension and.",
+   "free_plan": "Free plan: 'unlimited public and private repositories, PR summaries, and reviews in the VS Code extension and.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "WellSaid",
+   "slug": "wellsaid",
+   "url": "https://voxahq.in/tools/wellsaid",
+   "pricing": "Starter $19/mo ($10 annual), Pro $49/mo ($33 annual), Business $160/mo annual. Free plan: Free: 3 download minutes per month; no credit card needed.",
+   "free_plan": "Free: 3 download minutes per month; no credit card needed.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Fish Audio",
+   "slug": "fish-audio",
+   "url": "https://voxahq.in/tools/fish-audio",
+   "pricing": "Plus $15/mo, Pro $100/mo, Max $999/mo. Free plan: Free $0: 8,000 credits monthly (up to ~7 minutes of generation), 500 characters per generation; commercial us.",
+   "free_plan": "Free $0: 8,000 credits monthly (up to ~7 minutes of generation), 500 characters per generation; commercial us.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Stable Audio",
+   "slug": "stable-audio",
+   "url": "https://voxahq.in/tools/stable-audio",
+   "pricing": "Solo $12/mo, Session $30/mo, Producer $90/mo, Studio $199/mo. Free plan: Free $0: 50 credits/month (about 12 full-mix generations); commercial license..",
+   "free_plan": "Free $0: 50 credits/month (about 12 full-mix generations); commercial license..",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Soundful",
+   "slug": "soundful",
+   "url": "https://voxahq.in/tools/soundful",
+   "pricing": "Plus $4.99/mo, Pro $9.99/mo, Business $45.99/mo. Free plan: Last listed free plan, before Studio closed to the public: unlimited track generations, 25+ styles, 1 MP3 dow.",
+   "free_plan": "Last listed free plan, before Studio closed to the public: unlimited track generations, 25+ styles, 1 MP3 dow.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Presentations.AI",
+   "slug": "presentations-ai",
+   "url": "https://voxahq.in/tools/presentations-ai",
+   "pricing": "Basic $7/mo annual, Pro $20/mo annual, Gold $100/mo annual. Free plan: Free Starter plan: up to 400 credits, enough for about 40 slides.; Paid plans on the vendor page.",
+   "free_plan": "Free Starter plan: up to 400 credits, enough for about 40 slides.; Paid plans on the vendor page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "OpenArt",
+   "slug": "openart",
+   "url": "https://voxahq.in/tools/openart",
+   "pricing": "Starter $14/mo ($13 annual), Plus $34/mo ($27 annual), Pro $56/mo ($44 annual), Wonder $240/mo ($175 annual). No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Kimi",
+   "slug": "kimi",
+   "url": "https://voxahq.in/tools/kimi",
+   "pricing": "Plus $19/mo ($15 annual), Pro $39/mo ($31 annual), Max $99/mo ($79 annual), Ultra $199/mo ($159 annual). Free plan: Free plan is $0 (usage limits not stated on the pricing page); the plan was previously named Adagio..",
+   "free_plan": "Free plan is $0 (usage limits not stated on the pricing page); the plan was previously named Adagio..",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "GPTZero",
+   "slug": "gptzero",
+   "url": "https://voxahq.in/tools/gptzero",
+   "pricing": "Premium $23.99/mo ($12.99 annual), Professional $45.99/mo ($24.99 annual). Free plan: Free: 10,000 words per month; basic AI scan..",
+   "free_plan": "Free: 10,000 words per month; basic AI scan..",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Copyleaks",
+   "slug": "copyleaks",
+   "url": "https://voxahq.in/tools/copyleaks",
+   "pricing": "Personal $16.99/mo ($13.99 annual), Pro $99.99/mo ($74.99 annual). No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "WriteHuman",
+   "slug": "writehuman",
+   "url": "https://voxahq.in/tools/writehuman",
+   "pricing": "Basic $20/mo ($12 annual), Pro $29/mo ($19 annual), Ultra $59/mo ($39 annual). Free plan: Free: 3 requests per month, up to 250 words per request.; Paid plans on the vendor page.",
+   "free_plan": "Free: 3 requests per month, up to 250 words per request.; Paid plans on the vendor page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Picsart",
+   "slug": "picsart",
+   "url": "https://voxahq.in/tools/picsart",
+   "pricing": "Pro $15/mo ($10.5 annual), Ultra $75/mo ($60 annual). No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Kittl",
+   "slug": "kittl",
+   "url": "https://voxahq.in/tools/kittl",
+   "pricing": "Pro $19/mo ($14 annual), Expert $49/mo ($39 annual), Max $85/mo ($65 annual). Free plan: Free forever: 100 AI tokens one time (up to 20 images or 1 video); standard templates, exports and image and .",
+   "free_plan": "Free forever: 100 AI tokens one time (up to 20 images or 1 video); standard templates, exports and image and .",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Adobe Express",
+   "slug": "adobe-express",
+   "url": "https://voxahq.in/tools/adobe-express",
+   "pricing": "Premium $9.99/mo, Firefly Pro $19.99/mo. Free plan: Adobe Express Free US$0.00: limited generative AI credits (number not stated) with free daily generations of .",
+   "free_plan": "Adobe Express Free US$0.00: limited generative AI credits (number not stated) with free daily generations of .",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Rytr",
+   "slug": "rytr",
+   "url": "https://voxahq.in/tools/rytr",
+   "pricing": "Personal $19/mo ($15 annual), Pro $49/mo ($39 annual). Free plan: Free forever: 1 connected source; 25 active relationships.",
+   "free_plan": "Free forever: 1 connected source; 25 active relationships.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "TurboScribe",
+   "slug": "turboscribe",
+   "url": "https://voxahq.in/tools/turboscribe",
+   "pricing": "Unlimited $20/mo ($10 annual). Free plan: Free: 3 transcripts daily, each file up to 30 minutes, 1 upload at a time; lower priority..",
+   "free_plan": "Free: 3 transcripts daily, each file up to 30 minutes, 1 upload at a time; lower priority..",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Rev",
+   "slug": "rev",
+   "url": "https://voxahq.in/tools/rev",
+   "pricing": "Essentials $29.99/mo ($25.49 annual), Pro $59.99/mo ($47.99 annual). Free plan: Free: 45 minutes of AI transcription & captions per month, 1 user; English only.",
+   "free_plan": "Free: 45 minutes of AI transcription & captions per month, 1 user; English only.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Sonix",
+   "slug": "sonix",
+   "url": "https://voxahq.in/tools/sonix",
+   "pricing": "Pay as you go Custom, Core $25/mo, Advanced $50/mo, Pro $80/mo. No free plan: a trial only.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Fadr",
+   "slug": "fadr",
+   "url": "https://voxahq.in/tools/fadr",
+   "pricing": "Fadr Plus $10/mo ($8.33 annual). Free plan: Fadr Basic, free for life: unlimited stems, remixes and DJ sets with high-quality MP3 downloads (vocals, melo.",
+   "free_plan": "Fadr Basic, free for life: unlimited stems, remixes and DJ sets with high-quality MP3 downloads (vocals, melo.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "LALAL.AI",
+   "slug": "lalal-ai",
+   "url": "https://voxahq.in/tools/lalal-ai",
+   "pricing": "Lite $7.5/mo annual, Pro $15/mo annual. Free plan: Starter, always free: 10 minutes in the Relaxed Queue (the page doesn't say whether they renew); 200MB upload.",
+   "free_plan": "Starter, always free: 10 minutes in the Relaxed Queue (the page doesn't say whether they renew); 200MB upload.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Voice.ai",
+   "slug": "voice-ai",
+   "url": "https://voxahq.in/tools/voice-ai",
+   "pricing": "Starter $8/mo ($6.67 annual), Core $99/mo ($82.5 annual). Free plan: Free: 5k credits/month (5 minutes of text to speech or 3 audio tool usages); online voice changer, vocal remo.",
+   "free_plan": "Free: 5k credits/month (5 minutes of text to speech or 3 audio tool usages); online voice changer, vocal remo.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Kits AI",
+   "slug": "kits-ai",
+   "url": "https://voxahq.in/tools/kits-ai",
+   "pricing": "Starter $10/mo, Producer $30/mo, Professional $60/mo. Free plan: Free: 15 conversion minutes per month; 0 voice slots.",
+   "free_plan": "Free: 15 conversion minutes per month; 0 voice slots.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Creatify",
+   "slug": "creatify",
+   "url": "https://voxahq.in/tools/creatify",
+   "pricing": "Standard $15/mo ($10 annual), Pro $55/mo ($38 annual). Free plan: Free: 10 monthly credits (up to 2 video ads or 20 image ads); 300 AI actors.",
+   "free_plan": "Free: 10 monthly credits (up to 2 video ads or 20 image ads); 300 AI actors.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "D-ID",
+   "slug": "d-id",
+   "url": "https://voxahq.in/tools/d-id",
+   "pricing": "Lite $5.9/mo ($4.7 annual), Pro $29/mo ($16 annual), Advanced $196/mo ($108 annual). No free plan: a trial only.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Mureka",
+   "slug": "mureka",
+   "url": "https://voxahq.in/tools/mureka",
+   "pricing": "Pro $10/mo ($8 annual), Premier $30/mo ($24 annual). Free plan: Free: 4 songs a day on the free model (v7.5-all); audio downloads and commercial rights are locked on Free (p.",
+   "free_plan": "Free: 4 songs a day on the free model (v7.5-all); audio downloads and commercial rights are locked on Free (p.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Tunee",
+   "slug": "tunee",
+   "url": "https://voxahq.in/tools/tunee",
+   "pricing": "Basic $18/mo ($15 annual), Plus $38/mo ($30 annual), Pro $89/mo ($68 annual), Ultra $199/mo ($129 annual). Free plan: Free: daily check-in credits, up to 100 credits a day (Tunee sets the amount per account, so it isn't guarant.",
+   "free_plan": "Free: daily check-in credits, up to 100 credits a day (Tunee sets the amount per account, so it isn't guarant.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "MusicGPT",
+   "slug": "musicgpt",
+   "url": "https://voxahq.in/tools/musicgpt",
+   "pricing": "Plus $11.99/mo ($9.99 annual), Pro $21.99/mo ($16.99 annual), Ultra $49.99/mo ($32.99 annual). Free plan: Free forever: 500 credits/month on the v7 model; each MP3 download costs 50 credits.",
+   "free_plan": "Free forever: 500 credits/month on the v7 model; each MP3 download costs 50 credits.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Decktopus",
+   "slug": "decktopus",
+   "url": "https://voxahq.in/tools/decktopus",
+   "pricing": "Pro $24.99/mo ($9.99 annual), Business $44.99/mo ($19.99 annual). No free plan: a trial only.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Winston AI",
+   "slug": "winston-ai",
+   "url": "https://voxahq.in/tools/winston-ai",
+   "pricing": "Individual $18/mo ($10 annual), Professional $49/mo ($26 annual). No free plan: a trial only.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Undetectable AI",
+   "slug": "undetectable-ai",
+   "url": "https://voxahq.in/tools/undetectable-ai",
+   "pricing": "10K words $5/mo annual, 20K words $19/mo ($9.5 annual), 35K words $31/mo ($15.75 annual), 50K words $42/mo ($21.25 annual). Free plan: Free AI Detector with no signup; the text box takes up to 10,000 words per check (a monthly cap isn't stated).",
+   "free_plan": "Free AI Detector with no signup; the text box takes up to 10,000 words per check (a monthly cap isn't stated).",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Circleback",
+   "slug": "circleback",
+   "url": "https://voxahq.in/tools/circleback",
+   "pricing": "Pro $18/mo ($15 annual), Business $29/mo ($25 annual), Enterprise $35/mo annual. Free plan: Free $0: AI meeting notes, action items and speaker-labeled transcripts for online meetings (bot or bot-free .",
+   "free_plan": "Free $0: AI meeting notes, action items and speaker-labeled transcripts for online meetings (bot or bot-free .",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Pollo AI",
+   "slug": "pollo-ai",
+   "url": "https://voxahq.in/tools/pollo-ai",
+   "pricing": "Lite $15/mo ($12 annual), Pro $29/mo, Ultra $129/mo ($99 annual). Free plan: Free plan: 20 credits (renewal not stated on the pricing page); the plan comparison puts that at 4 videos on .",
+   "free_plan": "Free plan: 20 credits (renewal not stated on the pricing page); the plan comparison puts that at 4 videos on .",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "123FormBuilder",
+   "slug": "123formbuilder",
+   "url": "https://voxahq.in/tools/123formbuilder",
+   "pricing": "Basic $0, Gold $37/mo ($18.5 annual), Platinum $49/mo ($24.5 annual), Diamond $99/mo ($49.5 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Asana",
+   "slug": "asana",
+   "url": "https://voxahq.in/tools/asana",
+   "pricing": "Personal $0, Starter $13.49/mo ($10.99 annual), Advanced $30.49/mo ($24.99 annual), Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Avoma",
+   "slug": "avoma",
+   "url": "https://voxahq.in/tools/avoma",
+   "pricing": "Startup $29/mo ($19 annual), Organization $39/mo ($29 annual), Enterprise $39/mo annual. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Avos News",
+   "slug": "avos-news",
+   "url": "https://voxahq.in/tools/avos-news",
+   "pricing": "Starter $0, Plus $5/mo, Pro $16/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "BankSync",
+   "slug": "banksync",
+   "url": "https://voxahq.in/tools/banksync",
+   "pricing": "Starter $5/mo ($4 annual), Standard $7/mo ($6 annual), Professional $16/mo annual. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "BoldSign",
+   "slug": "boldsign",
+   "url": "https://voxahq.in/tools/boldsign",
+   "pricing": "Essential $0, Growth $15/mo ($5 annual), Business $25/mo ($15 annual), Premium $138/mo ($99 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Calilio",
+   "slug": "calilio",
+   "url": "https://voxahq.in/tools/calilio",
+   "pricing": "Standard $15/mo ($12 annual), Premium $35/mo ($28 annual), Custom Plan Custom. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Capacities",
+   "slug": "capacities",
+   "url": "https://voxahq.in/tools/capacities",
+   "pricing": "Capacities Basic $0, Capacities Pro $10.99/mo ($8.99 annual), Capacities Believer $12.99/mo ($10.99 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "ClickUp",
+   "slug": "clickup",
+   "url": "https://voxahq.in/tools/clickup",
+   "pricing": "Free Forever $0, Core $12/mo ($9 annual), Business $25/mo ($17 annual), Max $120/mo ($100 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Codecademy",
+   "slug": "codecademy",
+   "url": "https://voxahq.in/tools/codecademy",
+   "pricing": "Basic $0, Plus $29.99/mo ($14.99 annual), Pro $35.99/mo ($17.99 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Craft",
+   "slug": "craft",
+   "url": "https://voxahq.in/tools/craft",
+   "pricing": "Free $0, Plus $10/mo ($6.4 annual), Family $18/mo ($12 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Customgpt",
+   "slug": "customgpt",
+   "url": "https://voxahq.in/tools/customgpt",
+   "pricing": "Standard $99/mo ($89 annual), Premium $499/mo ($449 annual), Enterprise Custom. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "1min.AI",
+   "slug": "1min-ai",
+   "url": "https://voxahq.in/tools/1min-ai",
+   "pricing": "FREE $0, PRO $6.5/mo annual, BUSINESS $10/mo annual, ENTERPRISE $7/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "AI Studios",
+   "slug": "ai-studios",
+   "url": "https://voxahq.in/tools/ai-studios",
+   "pricing": "Free $0, Personal $29/mo ($24 annual), Team $69/mo ($55 annual), Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Aitubo",
+   "slug": "aitubo",
+   "url": "https://voxahq.in/tools/aitubo",
+   "pricing": "Free $0, Basic $15/mo ($13 annual), Standard $30/mo ($24 annual), Pro $60/mo ($45 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "AKOOL",
+   "slug": "akool",
+   "url": "https://voxahq.in/tools/akool",
+   "pricing": "Free $0, Starter $12/mo annual, Pro $30/mo ($21 annual), Pro Max $59/mo ($41.3 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Async",
+   "slug": "async",
+   "url": "https://voxahq.in/tools/async",
+   "pricing": "Free $0, Essentials $19.99/mo ($11.99 annual), Pro $39.99/mo ($23.99 annual), Teams $84.99/mo ($49.99 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Bonframe",
+   "slug": "bonframe",
+   "url": "https://voxahq.in/tools/bonframe",
+   "pricing": "Free $0, Standard (monthly subscription) $29/mo, Standard Custom, Pro Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Boolvideo",
+   "slug": "boolvideo",
+   "url": "https://voxahq.in/tools/boolvideo",
+   "pricing": "Free $0, Standard $19/mo ($14 annual), Pro $69/mo ($49 annual), Pro 2 $138/mo ($98 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "CapCut",
+   "slug": "capcut",
+   "url": "https://voxahq.in/tools/capcut",
+   "pricing": "Free $0, Pro $29.99/mo, Ultra $68/mo, Teams $14.99/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Capte",
+   "slug": "capte",
+   "url": "https://voxahq.in/tools/capte",
+   "pricing": "Starter $7/mo ($5 annual), Standard $20/mo ($18 annual), Premium $50/mo ($45 annual), Expert $110/mo. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Captions",
+   "slug": "captions",
+   "url": "https://voxahq.in/tools/captions",
+   "pricing": "Free Custom, Max $24.99/mo, Frontier $69.99/mo, Frontier 2x $139.99/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Clico",
+   "slug": "clico",
+   "url": "https://voxahq.in/tools/clico",
+   "pricing": "Free $0, Pro $19.9/mo ($16 annual), Max $49.9/mo ($40 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Clipoox",
+   "slug": "clipoox",
+   "url": "https://voxahq.in/tools/clipoox",
+   "pricing": "Free Custom, Starter $8/mo, Pro $20/mo, Ultimate $52/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Activepieces",
+   "slug": "activepieces",
+   "url": "https://voxahq.in/tools/activepieces",
+   "pricing": "Free $0, Plus $20/mo ($16 annual), Team $200/mo ($166 annual), Ultimate Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Agenta",
+   "slug": "agenta",
+   "url": "https://voxahq.in/tools/agenta",
+   "pricing": "Hobby $0, Starter $29/mo, Business $299/mo, Open source $0. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "AgentOps",
+   "slug": "agentops",
+   "url": "https://voxahq.in/tools/agentops",
+   "pricing": "Basic Custom, Pro $40/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Keum (formerly AgentPack)",
+   "slug": "agentpack",
+   "url": "https://voxahq.in/tools/agentpack",
+   "pricing": "Free Forever Plan $0, Growth Plan $30/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "AI InteleKt Inc.",
+   "slug": "ai-intelekt-inc",
+   "url": "https://voxahq.in/tools/ai-intelekt-inc",
+   "pricing": "Launch $497/mo, Optimize $970/mo, Dominate $2250/mo. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "aiFetchly",
+   "slug": "aifetchly",
+   "url": "https://voxahq.in/tools/aifetchly",
+   "pricing": "Community Custom, Go $5/mo, Plus $10/mo, Pro $30/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Airtable",
+   "slug": "airtable",
+   "url": "https://voxahq.in/tools/airtable",
+   "pricing": "Free Custom, Team $24/mo ($20 annual), Business $54/mo ($45 annual), Enterprise Scale Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Albato",
+   "slug": "albato",
+   "url": "https://voxahq.in/tools/albato",
+   "pricing": "Free $0, Pro $22/mo ($15 annual), Teams $93/mo ($65 annual), Custom Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "AppScenic",
+   "slug": "appscenic",
+   "url": "https://voxahq.in/tools/appscenic",
+   "pricing": "Free $0, Standard $39/mo, Pro $79/mo, Elite $99/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Appy.ai",
+   "slug": "appy-ai",
+   "url": "https://voxahq.in/tools/appy-ai",
+   "pricing": "Starter $0, AI Workforce $50/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Adobe Podcast",
+   "slug": "adobe-podcast",
+   "url": "https://voxahq.in/tools/adobe-podcast",
+   "pricing": "Free plan Custom, Firefly Pro plan $19.99/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Aqua Voice, Inc.",
+   "slug": "aquavoice",
+   "url": "https://voxahq.in/tools/aquavoice",
+   "pricing": "Free $0, Pro $12/mo ($10 annual), Max $24/mo ($19 annual), Business $24/mo ($19 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Assistable.ai",
+   "slug": "assistable-ai",
+   "url": "https://voxahq.in/tools/assistable-ai",
+   "pricing": "Startup $225/mo, Growth $450/mo, Agency $975/mo. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Audiorista",
+   "slug": "audiorista",
+   "url": "https://voxahq.in/tools/audiorista",
+   "pricing": "Demo $29/mo, Lite $240/mo, Business $400/mo, Enterprise $5000/mo. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Auphonic",
+   "slug": "auphonic",
+   "url": "https://voxahq.in/tools/auphonic",
+   "pricing": "Auphonic Free $0, Auphonic S $13/mo ($11 annual), Auphonic M $30/mo ($25 annual), Auphonic L $64/mo ($52 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Boomy",
+   "slug": "boomy",
+   "url": "https://voxahq.in/tools/boomy",
+   "pricing": "Free $0, Creator $9.99/mo, Pro $29.99/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Cartesia",
+   "slug": "cartesia",
+   "url": "https://voxahq.in/tools/cartesia",
+   "pricing": "Free $0, Pro $5/mo, Startup $49/mo, Scale $299/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Cleanvoice",
+   "slug": "cleanvoice",
+   "url": "https://voxahq.in/tools/cleanvoice",
+   "pricing": "Free Trial Custom, Subscription 10 Hours $11/mo, Subscription 30 Hours $28/mo, Subscription 100 Hours $90/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Adwisely",
+   "slug": "adwisely",
+   "url": "https://voxahq.in/tools/adwisely",
+   "pricing": "Concierge $249/mo, Self-Serve $49/mo. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Backlog by Nulab Inc",
+   "slug": "backlog-by-nulab-inc",
+   "url": "https://voxahq.in/tools/backlog-by-nulab-inc",
+   "pricing": "Free $0, Starter $35/mo, Standard $100/mo, Premium $175/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Caimera",
+   "slug": "caimera",
+   "url": "https://voxahq.in/tools/caimera",
+   "pricing": "Free $0, Mini $15/mo, Starter $45/mo, Pro $117/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Creately",
+   "slug": "creately",
+   "url": "https://voxahq.in/tools/creately",
+   "pricing": "Free $0, Pro $8/mo ($5 annual), Business $149/mo ($89 annual), Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Domer AI",
+   "slug": "domer-ai",
+   "url": "https://voxahq.in/tools/domer-ai",
+   "pricing": "Free $0, Starter $9.99/mo ($5 annual), Basic $19.99/mo, Pro $39.99/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Dzine",
+   "slug": "dzine",
+   "url": "https://voxahq.in/tools/dzine",
+   "pricing": "Beginner $8.99/mo ($7 annual), Creator $24.99/mo ($20 annual), Master $59.99/mo ($50 annual), Master Pro $149.99/mo ($120 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "FLORA",
+   "slug": "flora",
+   "url": "https://voxahq.in/tools/flora",
+   "pricing": "Free $0, Starter $18/mo ($14.4 annual), Pro $50/mo ($40 annual), Max $200/mo ($160 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Fuser",
+   "slug": "fuser",
+   "url": "https://voxahq.in/tools/fuser",
+   "pricing": "Free $0, Starter $5/mo ($4 annual), Creator $25/mo ($23 annual), Pro $50/mo ($45 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "HeadshotPro",
+   "slug": "headshotpro",
+   "url": "https://voxahq.in/tools/headshotpro",
+   "pricing": "Basic $29/mo, Professional $39/mo, Executive $59/mo, Team $19.5/mo. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "AhaSlides",
+   "slug": "ahaslides",
+   "url": "https://voxahq.in/tools/ahaslides",
+   "pricing": "Free $0, Essential $24.95/mo ($7.95 annual), Pro $46.75/mo ($15.25 annual), Edu Small $2.75/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Banani",
+   "slug": "banani",
+   "url": "https://voxahq.in/tools/banani",
+   "pricing": "Free $0, Plus $20/mo ($12 annual), Pro $50/mo ($30 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Customuse",
+   "slug": "customuse",
+   "url": "https://voxahq.in/tools/customuse",
+   "pricing": "Starter $14.99/mo ($11.99 annual), Pro $35/mo ($28 annual), Studio $99/mo ($79.2 annual), Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Designs.ai",
+   "slug": "designs-ai",
+   "url": "https://voxahq.in/tools/designs-ai",
+   "pricing": "Go $9.9/mo ($8.3 annual), Plus $19.5/mo ($12.5 annual), Pro $79/mo ($58.3 annual), Enterprise $639/mo ($533 annual). No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Durable",
+   "slug": "durable",
+   "url": "https://voxahq.in/tools/durable",
+   "pricing": "Free $0, Launch $25/mo ($22 annual), Grow $49/mo ($41 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Glorify",
+   "slug": "glorify",
+   "url": "https://voxahq.in/tools/glorify",
+   "pricing": "Free $0, Premium $19.99/mo, Enterprise $49.99/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "AI Detector Pro",
+   "slug": "ai-detector-pro",
+   "url": "https://voxahq.in/tools/ai-detector-pro",
+   "pricing": "Free Custom, Basic $27.98/mo, Unlimited $49.98/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Anyword",
+   "slug": "anyword",
+   "url": "https://voxahq.in/tools/anyword",
+   "pricing": "Starter $49/mo ($39 annual), Data-Driven $99/mo ($79 annual), Business Custom, Enterprise Custom. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Content Foundry",
+   "slug": "content-foundry",
+   "url": "https://voxahq.in/tools/content-foundry",
+   "pricing": "Essential $29/mo, Starter $49/mo, Content Foundry $99/mo. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "DetectGPT",
+   "slug": "detectgpt",
+   "url": "https://voxahq.in/tools/detectgpt",
+   "pricing": "Essential $15/mo, Pro $29/mo, Team $59/mo. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "HeyNews",
+   "slug": "heynews",
+   "url": "https://voxahq.in/tools/heynews",
+   "pricing": "Hobbyist $39/mo ($27.3 annual), Starter $99/mo ($69.3 annual), Pro $299/mo ($209.3 annual), Team $499/mo ($349.3 annual). No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Makebook",
+   "slug": "makebook",
+   "url": "https://voxahq.in/tools/makebook",
+   "pricing": "Starter $10/mo, Pro $39/mo, Agency $99/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Pangram Labs",
+   "slug": "pangram-labs",
+   "url": "https://voxahq.in/tools/pangram-labs",
+   "pricing": "Individual $20/mo, Professional $65/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Paragraph AI",
+   "slug": "paragraph-ai",
+   "url": "https://voxahq.in/tools/paragraph-ai",
+   "pricing": "Free $0, Pro $24.99/mo ($12.49 annual), Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "AIsa",
+   "slug": "aisa-one",
+   "url": "https://voxahq.in/tools/aisa-one",
+   "pricing": "Starter Custom, Developer Custom, Builder $19/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Apiframe",
+   "slug": "apiframe",
+   "url": "https://voxahq.in/tools/apiframe",
+   "pricing": "Basic $39/mo, Pro $99/mo, Growth $399/mo, Scale $749/mo. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Arize AI",
+   "slug": "arize-ai",
+   "url": "https://voxahq.in/tools/arize-ai",
+   "pricing": "AX Free $0, AX Pro $50/mo, AX Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Baseten",
+   "slug": "baseten",
+   "url": "https://voxahq.in/tools/baseten",
+   "pricing": "Pay as you go Custom, Production scale Custom, Rate $0.2/mo. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Braintrust",
+   "slug": "braintrust",
+   "url": "https://voxahq.in/tools/braintrust",
+   "pricing": "Starter $0, Pro $249/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Checkly",
+   "slug": "checkly",
+   "url": "https://voxahq.in/tools/checkly",
+   "pricing": "Hobby $0, Starter $29/mo ($24 annual), Team $80/mo ($64 annual), Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Chroma",
+   "slug": "chroma",
+   "url": "https://voxahq.in/tools/chroma",
+   "pricing": "Starter $0, Team $250/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Fireworks AI",
+   "slug": "fireworks-ai",
+   "url": "https://voxahq.in/tools/fireworks-ai",
+   "pricing": "Nexus Pro $8/mo, Nexus Team $10/mo. No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Anara",
+   "slug": "anara",
+   "url": "https://voxahq.in/tools/anara",
+   "pricing": "Free $0, Plus $10/mo ($8 annual), Pro $20/mo ($16 annual), Max 5x $100/mo ($80 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "AnswerThis",
+   "slug": "answerthis",
+   "url": "https://voxahq.in/tools/answerthis",
+   "pricing": "Free $0, Pro $35/mo, Research $75/mo, Max $250/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Chat AI 5",
+   "slug": "chat-5",
+   "url": "https://voxahq.in/tools/chat-5",
+   "pricing": "Free $0, Pro (Yearly) $59.99/mo, Max 5x (Yearly) $249.99/mo, Max 10x (Yearly) $499.99/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "CloudTalk",
+   "slug": "cloudtalk",
+   "url": "https://voxahq.in/tools/cloudtalk",
+   "pricing": "Starter $34/mo ($25 annual), Essential $39/mo ($29 annual), Expert $69/mo ($49 annual). No free plan: no free plan listed.",
+   "free_plan": "No free plan.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Coinask",
+   "slug": "coinask",
+   "url": "https://voxahq.in/tools/coinask",
+   "pricing": "FREE $0, PLUS $19/mo ($15 annual), PRO $59/mo ($46 annual), MAX $149/mo ($120 annual). Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "DocsAutomator",
+   "slug": "docsautomator",
+   "url": "https://voxahq.in/tools/docsautomator",
+   "pricing": "Professional $29/mo annual, Business $79/mo annual, Scale $199/mo annual. Free plan: No free plan listed on the pricing page; Professional from $29 a month; Prices read from t.",
+   "free_plan": "No free plan listed on the pricing page; Professional from $29 a month; Prices read from t.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Eodly",
+   "slug": "eodly",
+   "url": "https://voxahq.in/tools/eodly",
+   "pricing": "Free $0, Team $29/mo, Growth $49/mo, Scale $89/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Eurekaa.io",
+   "slug": "eurekaa-io",
+   "url": "https://voxahq.in/tools/eurekaa-io",
+   "pricing": "Researcher $14/mo annual, Creator $16/mo annual, Month to month $39/mo, Pro $44/. Free plan: No free plan listed on the pricing page; Month to month from $39 a month; Prices read from.",
+   "free_plan": "No free plan listed on the pricing page; Month to month from $39 a month; Prices read from.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Formaloo",
+   "slug": "formaloo",
+   "url": "https://voxahq.in/tools/formaloo",
+   "pricing": "Free $0, Pro $39/mo annual, Business $129/mo annual, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Fyxer",
+   "slug": "fyxer",
+   "url": "https://voxahq.in/tools/fyxer",
+   "pricing": "Free $0, Pro $49/mo annual, Team $99/mo annual, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Guideflow",
+   "slug": "guideflow",
+   "url": "https://voxahq.in/tools/guideflow",
+   "pricing": "Free $0, Solo $40/mo annual, Startup $599/mo annual, Advanced $1799/mo annual, E. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Happy Scribe",
+   "slug": "happy-scribe",
+   "url": "https://voxahq.in/tools/happy-scribe",
+   "pricing": "Free $0, Basic $17/mo annual, Pro $29/mo annual, Business $89/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Heyflow",
+   "slug": "heyflow",
+   "url": "https://voxahq.in/tools/heyflow",
+   "pricing": "Starter $29/mo annual, Growth $129/mo annual, Scale $299/mo annual, Enterprise $. Free plan: No free plan listed on the pricing page; Starter from $29 a month; Prices read from the ve.",
+   "free_plan": "No free plan listed on the pricing page; Starter from $29 a month; Prices read from the ve.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Kai",
+   "slug": "hirekai",
+   "url": "https://voxahq.in/tools/hirekai",
+   "pricing": "Free trial $0, Base $20/mo, Pro $50/mo, Ultra $100/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Hubstaff",
+   "slug": "hubstaff",
+   "url": "https://voxahq.in/tools/hubstaff",
+   "pricing": "Starter Custom, Grow Custom, Team $10/mo, Enterprise $25/mo annual. Free plan: No free plan listed on the pricing page; Team from $10 a month; Prices read from the vendo.",
+   "free_plan": "No free plan listed on the pricing page; Team from $10 a month; Prices read from the vendo.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Crayo",
+   "slug": "crayo",
+   "url": "https://voxahq.in/tools/crayo",
+   "pricing": "Hobby $29/mo annual, Clipper $59/mo annual, Pro $129/mo annual. Free plan: No free plan listed on the pricing page; Hobby from $29 a month; Prices read from the vend.",
+   "free_plan": "No free plan listed on the pricing page; Hobby from $29 a month; Prices read from the vend.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "DeeVid AI",
+   "slug": "deevid-ai",
+   "url": "https://voxahq.in/tools/deevid-ai",
+   "pricing": "Lite $14/mo annual, Pro $35/mo annual, Premium $159/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "DupDub",
+   "slug": "dupdub",
+   "url": "https://voxahq.in/tools/dupdub",
+   "pricing": "Free $0, Personal $15/mo annual, Professional $40/mo annual, Ultimate $150/mo an. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Elai",
+   "slug": "elai",
+   "url": "https://voxahq.in/tools/elai",
+   "pricing": "Free $0, Creator $29/mo annual, Team $125/mo annual, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Exemplary AI",
+   "slug": "exemplary-ai",
+   "url": "https://voxahq.in/tools/exemplary-ai",
+   "pricing": "Free $0, Pro $29/mo annual, Creator $49/mo annual, Business $149/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "FlexClip",
+   "slug": "flexclip",
+   "url": "https://voxahq.in/tools/flexclip",
+   "pricing": "Free $0, Plus $19.99/mo annual, Business $29.99/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Gling",
+   "slug": "gling",
+   "url": "https://voxahq.in/tools/gling",
+   "pricing": "Free $0, Plus $20/mo annual, Pro $40/mo annual, Elite $100/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Guideless",
+   "slug": "guideless",
+   "url": "https://voxahq.in/tools/guideless",
+   "pricing": "Free $0, Pro $29/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Hedra",
+   "slug": "hedra",
+   "url": "https://voxahq.in/tools/hedra",
+   "pricing": "Model Factory Custom, GPU compute Custom, Estimated monthly cost $996/mo. Free plan: No free plan listed on the pricing page; Estimated monthly cost from $996 a month; Prices .",
+   "free_plan": "No free plan listed on the pricing page; Estimated monthly cost from $996 a month; Prices .",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Bardeen",
+   "slug": "bardeen",
+   "url": "https://voxahq.in/tools/bardeen",
+   "pricing": "Basic $10/mo, Premium $50/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Bench",
+   "slug": "bench",
+   "url": "https://voxahq.in/tools/bench",
+   "pricing": "Bookkeeping $399/mo, Bookkeeping + Tax $649/mo, Bookkeeping Light $199/mo, Fract. Free plan: No free plan listed on the pricing page; Bookkeeping from $399 a month; Prices read from t.",
+   "free_plan": "No free plan listed on the pricing page; Bookkeeping from $399 a month; Prices read from t.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Bika.ai",
+   "slug": "bika-ai",
+   "url": "https://voxahq.in/tools/bika-ai",
+   "pricing": "Free $0, Plus $19/mo annual, Team $39/mo annual, Business $199/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Brizy",
+   "slug": "brizy",
+   "url": "https://voxahq.in/tools/brizy",
+   "pricing": "Venture (Brizy Cloud Shops add-on) $20/mo, Business (Brizy Cloud Shops add-on) $. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Calendly",
+   "slug": "calendly",
+   "url": "https://voxahq.in/tools/calendly",
+   "pricing": "Free $0, Standard $12/mo annual, Teams $20/mo annual, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Chatling",
+   "slug": "chatling",
+   "url": "https://voxahq.in/tools/chatling",
+   "pricing": "Free $0, Starter $25/mo annual, Growth $75/mo annual, Scale $295/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Chipp",
+   "slug": "chipp",
+   "url": "https://voxahq.in/tools/chipp",
+   "pricing": "Do it yourself $299/mo, Configure your template $299/mo, Custom build $299/mo. Free plan: No free plan listed on the pricing page; Do it yourself from $299 a month; Prices read fro.",
+   "free_plan": "No free plan listed on the pricing page; Do it yourself from $299 a month; Prices read fro.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Chromatic AI",
+   "slug": "chromatic-ai",
+   "url": "https://voxahq.in/tools/chromatic-ai",
+   "pricing": "Ray $20/mo annual, Beam $50/mo annual, Focus $100/mo annual, Spectrum $200/mo an. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "CoRecruit (formerly Quil)",
+   "slug": "corecruit-formerly-quil",
+   "url": "https://voxahq.in/tools/corecruit-formerly-quil",
+   "pricing": "Starter $85/mo annual, Growth $75/mo annual, Professional $71/mo annual, Enterpr. Free plan: No free plan listed on the pricing page; Starter from $85 a month; Prices read from the ve.",
+   "free_plan": "No free plan listed on the pricing page; Starter from $85 a month; Prices read from the ve.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Corpusiq.io",
+   "slug": "corpusiq-io",
+   "url": "https://voxahq.in/tools/corpusiq-io",
+   "pricing": "Solo $29.95/mo, Team $109.95/mo, Business $189.95/mo, Enterprise Custom. Free plan: No free plan listed on the pricing page; Solo from $29.95 a month; Prices read from the ve.",
+   "free_plan": "No free plan listed on the pricing page; Solo from $29.95 a month; Prices read from the ve.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "AI Fiesta",
+   "slug": "fiesta",
+   "url": "https://voxahq.in/tools/fiesta",
+   "pricing": "Gemini $60/mo, Pay monthly $12/mo, Just $7/mo annual, Token Usage Policy Applies. Free plan: No free plan listed on the pricing page; Gemini from $60 a month; Prices read from the ven.",
+   "free_plan": "No free plan listed on the pricing page; Gemini from $60 a month; Prices read from the ven.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Flowith",
+   "slug": "flowith",
+   "url": "https://voxahq.in/tools/flowith",
+   "pricing": "Go $9.99/mo annual, Pro $20/mo annual, Ultimate $48/mo annual, Infinite $200/mo . Free plan: No free plan listed on the pricing page; Go from $9.99 a month; Prices read from the vendo.",
+   "free_plan": "No free plan listed on the pricing page; Go from $9.99 a month; Prices read from the vendo.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Gleap",
+   "slug": "gleap",
+   "url": "https://voxahq.in/tools/gleap",
+   "pricing": "Hobby $35/mo annual, Growth $119/mo annual, Pro $359/mo annual, Enterprise $1199. Free plan: No free plan listed on the pricing page; Hobby from $35 a month; Prices read from the vend.",
+   "free_plan": "No free plan listed on the pricing page; Hobby from $35 a month; Prices read from the vend.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Jobholler",
+   "slug": "jobholler",
+   "url": "https://voxahq.in/tools/jobholler",
+   "pricing": "Starter $85/mo annual, Core $149/mo annual, Pro $399/mo annual. Free plan: No free plan listed on the pricing page; Starter from $85 a month; Prices read from the ve.",
+   "free_plan": "No free plan listed on the pricing page; Starter from $85 a month; Prices read from the ve.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Granular",
+   "slug": "granularapp",
+   "url": "https://voxahq.in/tools/granularapp",
+   "pricing": "Free $0, Monthly $12.99/mo, Annual $10.75/mo annual, Lifetime Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Hugging Face",
+   "slug": "hugging-face",
+   "url": "https://voxahq.in/tools/hugging-face",
+   "pricing": "PRO Account $9/mo, Team $20/mo, Enterprise $50/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Kong",
+   "slug": "kong",
+   "url": "https://voxahq.in/tools/kong",
+   "pricing": "Plus $25/mo, Enterprise Custom. Free plan: No free plan listed on the pricing page; Plus from $25 a month; Prices read from the vendo.",
+   "free_plan": "No free plan listed on the pricing page; Plus from $25 a month; Prices read from the vendo.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "LangChain",
+   "slug": "langchain",
+   "url": "https://voxahq.in/tools/langchain",
+   "pricing": "Developer $0, Plus $39/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Langfuse",
+   "slug": "langfuse",
+   "url": "https://voxahq.in/tools/langfuse",
+   "pricing": "Hobby $0, Core $29/mo, Pro $199/mo, Enterprise $2499/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Insomnia",
+   "slug": "insomnia",
+   "url": "https://voxahq.in/tools/insomnia",
+   "pricing": "Essentials $0, Pro $12/mo annual, Enterprise $45/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Let's Enhance",
+   "slug": "lets-enhance",
+   "url": "https://voxahq.in/tools/lets-enhance",
+   "pricing": "Free Custom, Starter $12/mo annual, Pro $32/mo annual, Max $45/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "LogoAI",
+   "slug": "logoai",
+   "url": "https://voxahq.in/tools/logoai",
+   "pricing": "7-Day Trial Custom, Pro $20/mo. Free plan: No free plan listed on the pricing page; Pro from $20 a month; Prices read from the vendor.",
+   "free_plan": "No free plan listed on the pricing page; Pro from $20 a month; Prices read from the vendor.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Magnific",
+   "slug": "magnific",
+   "url": "https://voxahq.in/tools/magnific",
+   "pricing": "Premium $16/mo annual, Plus $36/mo annual, Pro $88/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "PicWish",
+   "slug": "picwish",
+   "url": "https://voxahq.in/tools/picwish",
+   "pricing": "Pro $9.99/mo annual, Max $29.99/mo annual, Weekly Custom, Free Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Kalyvox",
+   "slug": "kalyvox",
+   "url": "https://voxahq.in/tools/kalyvox",
+   "pricing": "Solo $95/mo, Pro $195/mo, Business $269/mo. Free plan: No free plan listed on the pricing page; Solo from $95 a month; Prices read from the vendo.",
+   "free_plan": "No free plan listed on the pricing page; Solo from $95 a month; Prices read from the vendo.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "My AI Front Desk",
+   "slug": "my-ai-front-desk",
+   "url": "https://voxahq.in/tools/my-ai-front-desk",
+   "pricing": "Business-in-a-Box $99/mo annual, Partner / Enterprise Custom. Free plan: No free plan listed on the pricing page; Business-in-a-Box from $99 a month; Prices read f.",
+   "free_plan": "No free plan listed on the pricing page; Business-in-a-Box from $99 a month; Prices read f.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Paraspeech",
+   "slug": "paraspeech",
+   "url": "https://voxahq.in/tools/paraspeech",
+   "pricing": "Monthly $14.99/mo, Yearly $8.25/mo annual, Lifetime Custom, Enterprise Custom. Free plan: No free plan listed on the pricing page; Monthly from $14.99 a month; Prices read from the.",
+   "free_plan": "No free plan listed on the pricing page; Monthly from $14.99 a month; Prices read from the.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Paraphrase Tool",
+   "slug": "paraphrase-tool",
+   "url": "https://voxahq.in/tools/paraphrase-tool",
+   "pricing": "Monthly $12.99/mo, Annual $4.99/mo annual, Prepay Credits Custom. Free plan: No free plan listed on the pricing page; Monthly from $12.99 a month; Prices read from the.",
+   "free_plan": "No free plan listed on the pricing page; Monthly from $12.99 a month; Prices read from the.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Paraphraser.io",
+   "slug": "paraphraser-io",
+   "url": "https://voxahq.in/tools/paraphraser-io",
+   "pricing": "Silver Custom, Gold $9.55/mo, Diamond Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Phrasly",
+   "slug": "phrasly",
+   "url": "https://voxahq.in/tools/phrasly",
+   "pricing": "3 Day Access $19.99/mo annual, Unlimited $24.99/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Hostinger",
+   "slug": "hostinger",
+   "url": "https://voxahq.in/tools/hostinger",
+   "pricing": "Premium $1.99/mo, Unlimited $2.79/mo, Cloud Startup $7/mo, Agency Startup Custom. Free plan: No free plan listed on the pricing page; Premium from $1.99 a month; Prices read from the .",
+   "free_plan": "No free plan listed on the pricing page; Premium from $1.99 a month; Prices read from the .",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Hup",
+   "slug": "hup-ai-inc",
+   "url": "https://voxahq.in/tools/hup-ai-inc",
+   "pricing": "Free $0, Plus $25/mo, Max $50/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "HypeScribe",
+   "slug": "hypescribe",
+   "url": "https://voxahq.in/tools/hypescribe",
+   "pricing": "Free Trial Custom, Starter $6.99/mo annual, Pro $7.99/mo annual, Ultra $12.99/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Inbox Zero",
+   "slug": "inboxzero",
+   "url": "https://voxahq.in/tools/inboxzero",
+   "pricing": "Starter $25/mo annual, Plus $35/mo annual, Professional $50/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Insightful",
+   "slug": "insightful",
+   "url": "https://voxahq.in/tools/insightful",
+   "pricing": "Analytics $10/mo annual, Insights $24/mo annual, Intelligence Custom. Free plan: No free plan listed on the pricing page; Analytics from $10 a month; Prices read from the .",
+   "free_plan": "No free plan listed on the pricing page; Analytics from $10 a month; Prices read from the .",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Hipol",
+   "slug": "hipol",
+   "url": "https://voxahq.in/tools/hipol",
+   "pricing": "A little connection $14.99/mo, Stay a little longer $39.99/mo, More moments toge. Free plan: No free plan listed on the pricing page; A little connection from $14.99 a month; Prices r.",
+   "free_plan": "No free plan listed on the pricing page; A little connection from $14.99 a month; Prices r.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "IntelligentVideos",
+   "slug": "intelligentvideos",
+   "url": "https://voxahq.in/tools/intelligentvideos",
+   "pricing": "Creator $60/mo annual, Studio $180/mo annual. Free plan: No free plan listed on the pricing page; Creator from $60 a month; Prices read from the ve.",
+   "free_plan": "No free plan listed on the pricing page; Creator from $60 a month; Prices read from the ve.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "JoggAI",
+   "slug": "joggai",
+   "url": "https://voxahq.in/tools/joggai",
+   "pricing": "Free $0, Starter $29/mo annual, Creator 1 $49/mo annual, Team $215/mo annual, En. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Kapwing",
+   "slug": "kapwing",
+   "url": "https://voxahq.in/tools/kapwing",
+   "pricing": "Free $0, Pro $24/mo annual, Business $64/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Context.dev",
+   "slug": "context-dev",
+   "url": "https://voxahq.in/tools/context-dev",
+   "pricing": "Free Tier $0, Developer $20/mo annual, Pro $90/mo annual, Growth $300/mo annual,. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Dalilou",
+   "slug": "dalilou",
+   "url": "https://voxahq.in/tools/dalilou",
+   "pricing": "Starter $29.9/mo, Pro $69/mo, Business $199/mo. Free plan: No free plan listed on the pricing page; Starter from $29.9 a month; Prices read from the .",
+   "free_plan": "No free plan listed on the pricing page; Starter from $29.9 a month; Prices read from the .",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Demodesk",
+   "slug": "demodesk",
+   "url": "https://voxahq.in/tools/demodesk",
+   "pricing": "Capture $29/mo annual, Coaching & AI $59/mo annual, Enterprise Custom. Free plan: No free plan listed on the pricing page; Capture from $29 a month; Prices read from the ve.",
+   "free_plan": "No free plan listed on the pricing page; Capture from $29 a month; Prices read from the ve.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Krater",
+   "slug": "kraterai",
+   "url": "https://voxahq.in/tools/kraterai",
+   "pricing": "Pro Custom, Ultra Custom, Max Custom, Enterprise Custom, Email support $247/mo a. Free plan: No free plan listed on the pricing page; Email support from $247 a month; Prices read from.",
+   "free_plan": "No free plan listed on the pricing page; Email support from $247 a month; Prices read from.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Landbot",
+   "slug": "landbot",
+   "url": "https://voxahq.in/tools/landbot",
+   "pricing": "Free $0, Starter $40/mo annual, Professional $100/mo annual, Professional WA $16. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "LlamaIndex",
+   "slug": "llamaindex",
+   "url": "https://voxahq.in/tools/llamaindex",
+   "pricing": "Pay-as-you-go $0, Pro $500/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "MemCell, Inc.",
+   "slug": "memcell",
+   "url": "https://voxahq.in/tools/memcell",
+   "pricing": "Free $0, Pro $19/mo, Team $19/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Pikzels",
+   "slug": "pikzels",
+   "url": "https://voxahq.in/tools/pikzels",
+   "pricing": "Essential $39/mo annual, Premium $59/mo annual, Ultimate $119/mo annual. Free plan: No free plan listed on the pricing page; Essential from $39 a month; Prices read from the .",
+   "free_plan": "No free plan listed on the pricing page; Essential from $39 a month; Prices read from the .",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Async (formerly Podcastle)",
+   "slug": "podcastle",
+   "url": "https://voxahq.in/tools/podcastle",
+   "pricing": "Free $0, Essentials $19.99/mo annual, Pro $39.99/mo annual, Teams $84.99/mo annu. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "ProWritingAid",
+   "slug": "prowritingaid",
+   "url": "https://voxahq.in/tools/prowritingaid",
+   "pricing": "Free $0, Premium $30/mo annual, Premium Pro $36/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Jitter",
+   "slug": "jitter",
+   "url": "https://voxahq.in/tools/jitter",
+   "pricing": "Free $0, Pro $19/mo annual, Max $49/mo annual, Ultra $89/mo annual, Enterprise C. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Pixelcut",
+   "slug": "pixelcut",
+   "url": "https://voxahq.in/tools/pixelcut",
+   "pricing": "Free $0, Pro $10/mo annual, Business $30/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "involve.me",
+   "slug": "involve-me",
+   "url": "https://voxahq.in/tools/involve-me",
+   "pricing": "Start $49/mo annual, Grow $99/mo annual, Scale $199/mo annual, Enterprise $499/m. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Jace AI",
+   "slug": "jace",
+   "url": "https://voxahq.in/tools/jace",
+   "pricing": "Plus Plan $25/mo annual, Pro Plan $50/mo annual, Enterprise Plan Custom. Free plan: No free plan listed on the pricing page; Plus Plan from $25 a month; Prices read from the .",
+   "free_plan": "No free plan listed on the pricing page; Plus Plan from $25 a month; Prices read from the .",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Jibble",
+   "slug": "jibble",
+   "url": "https://voxahq.in/tools/jibble",
+   "pricing": "Your annual savings $22533/mo, Hours / week recovered $0. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Jotform",
+   "slug": "jotform",
+   "url": "https://voxahq.in/tools/jotform",
+   "pricing": "Starter $0, Bronze $39/mo annual, Silver $49/mo annual, Gold $129/mo annual, Ent. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "LingoHub",
+   "slug": "lingohub",
+   "url": "https://voxahq.in/tools/lingohub",
+   "pricing": "Platform $249/mo annual, Enterprise Custom. Free plan: No free plan listed on the pricing page; Platform from $249 a month; Prices read from the .",
+   "free_plan": "No free plan listed on the pricing page; Platform from $249 a month; Prices read from the .",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Lunacal",
+   "slug": "lunacal",
+   "url": "https://voxahq.in/tools/lunacal",
+   "pricing": "Standard $9/mo, Teams $15/mo, Enterprise $25/mo. Free plan: No free plan listed on the pricing page; Standard from $9 a month; Prices read from the ve.",
+   "free_plan": "No free plan listed on the pricing page; Standard from $9 a month; Prices read from the ve.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "MarketingBoost",
+   "slug": "marketingboost",
+   "url": "https://voxahq.in/tools/marketingboost",
+   "pricing": "Gold $37/mo, Gold+ $28.91/mo annual, Platinum $97/mo annual, Platinum DOUBLE $12. Free plan: No free plan listed on the pricing page; Gold from $37 a month; Prices read from the vendo.",
+   "free_plan": "No free plan listed on the pricing page; Gold from $37 a month; Prices read from the vendo.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "klap",
+   "slug": "klap",
+   "url": "https://voxahq.in/tools/klap",
+   "pricing": "Basic $29/mo annual, Pro $79/mo annual, Pro+ $189/mo annual. Free plan: No free plan listed on the pricing page; Basic from $29 a month; Prices read from the vend.",
+   "free_plan": "No free plan listed on the pricing page; Basic from $29 a month; Prices read from the vend.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "KreadoAI",
+   "slug": "kreadoai",
+   "url": "https://voxahq.in/tools/kreadoai",
+   "pricing": "Free $0, Premium $19/mo annual, Pro $40/mo annual, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Listnr",
+   "slug": "listnr",
+   "url": "https://voxahq.in/tools/listnr",
+   "pricing": "Free $0, Individual $19/mo, Solo $39/mo, Agency $99/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Lumen5",
+   "slug": "lumen5",
+   "url": "https://voxahq.in/tools/lumen5",
+   "pricing": "Free $0, Basic $29/mo annual, Starter $79/mo annual, Pro $199/mo annual, Team Cu. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "MagicLight",
+   "slug": "magiclight",
+   "url": "https://voxahq.in/tools/magiclight",
+   "pricing": "Standard $15/mo annual, Plus $28/mo annual, Pro $44/mo annual, Ultra $90/mo annu. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Devs.ai",
+   "slug": "devs-ai",
+   "url": "https://voxahq.in/tools/devs-ai",
+   "pricing": "Free $0, Personal $18/mo annual, Business $36/mo annual, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "E2B",
+   "slug": "e2b",
+   "url": "https://voxahq.in/tools/e2b",
+   "pricing": "Hobby $0, Pro $150/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Easy-Peasy.AI",
+   "slug": "easy-peasy-ai",
+   "url": "https://voxahq.in/tools/easy-peasy-ai",
+   "pricing": "Free $0, Starter $16/mo annual, Unlimited 50 $24/mo annual, Unlimited $32/mo ann. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Ember",
+   "slug": "ember-origin",
+   "url": "https://voxahq.in/tools/ember-origin",
+   "pricing": "Free $0, Starter $19/mo annual, Pro $39/mo annual, Max $149/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Equibles",
+   "slug": "equibles",
+   "url": "https://voxahq.in/tools/equibles",
+   "pricing": "Free $0, Plus $14.99/mo annual, Pro $49.99/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Laxis",
+   "slug": "laxis",
+   "url": "https://voxahq.in/tools/laxis",
+   "pricing": "Basic $0, Premium $15.99/mo annual, Business $29.99/mo annual, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Manychat",
+   "slug": "manychat",
+   "url": "https://voxahq.in/tools/manychat",
+   "pricing": "Free $0, Essential $17/mo annual, Pro $39/mo annual, Business $99/mo annual, Adv. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Nimbus Intelligence, Inc.",
+   "slug": "nimbus-intelligence-inc",
+   "url": "https://voxahq.in/tools/nimbus-intelligence-inc",
+   "pricing": "Free $0, Pro $20/mo annual, Scale $99/mo annual, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Poncho Influencer v1",
+   "slug": "merit-systems",
+   "url": "https://voxahq.in/tools/merit-systems",
+   "pricing": "Free $0, Pro $20/mo, Team $20/mo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "NOAN",
+   "slug": "noan",
+   "url": "https://voxahq.in/tools/noan",
+   "pricing": "Free $0, Starter $99/mo, Team $299/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Pinin",
+   "slug": "pinin",
+   "url": "https://voxahq.in/tools/pinin",
+   "pricing": "Free $0, Giotto \u2014 Personal $15/mo annual, Botticelli \u2014 Professional $40/mo annua. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Pixa",
+   "slug": "pixa",
+   "url": "https://voxahq.in/tools/pixa",
+   "pricing": "Free $0, Starter $20/mo, Pro $60/mo, Max $130/mo, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Resemble AI",
+   "slug": "resemble-ai",
+   "url": "https://voxahq.in/tools/resemble-ai",
+   "pricing": "FLEX $0, TEAM $350/mo annual, BUSINESS $1000/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "RSS.com",
+   "slug": "rss-com",
+   "url": "https://voxahq.in/tools/rss-com",
+   "pricing": "Free $0, Plus $19.99/mo annual, Pro $34.99/mo annual, Max $49.99/mo annual. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Sider",
+   "slug": "sider",
+   "url": "https://voxahq.in/tools/sider",
+   "pricing": "Nano $10/mo annual, Lite $25/mo annual, Pro $50/mo annual, Max $100/mo annual. Free plan: No free plan listed on the pricing page; Nano from $10 a month; Prices read from the vendo.",
+   "free_plan": "No free plan listed on the pricing page; Nano from $10 a month; Prices read from the vendo.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Kombai",
+   "slug": "kombai",
+   "url": "https://voxahq.in/tools/kombai",
+   "pricing": "Free $0, Pro $20/mo annual, Team $40/mo annual, Enterprise Custom. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "MakeUGC",
+   "slug": "makeugc",
+   "url": "https://voxahq.in/tools/makeugc",
+   "pricing": "Starter $59/mo annual, Growth $79/mo annual, Pro $149/mo annual. Free plan: No free plan listed on the pricing page; Starter from $59 a month; Prices read from the ve.",
+   "free_plan": "No free plan listed on the pricing page; Starter from $59 a month; Prices read from the ve.",
+   "source": "voxahq.in"
+  },
+  {
+   "name": "Ollama",
+   "slug": "ollama",
+   "url": "https://voxahq.in/tools/ollama",
+   "pricing": "Pay as you go $0, Pro $20/mo annual, Max $100/mo, Team $500/mo, Enterprise Custo. Free plan: Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "free_plan": "Free plan listed on the vendor page; Limits are not published on the pricing page; Paid pl.",
+   "source": "voxahq.in"
+  }
+ ]
+}
