@@ -1,3 +1,5 @@
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/voxahq1-sys/voxahq-mcp)
+
 # VOXA MCP Server
 
 AI tool pricing & free-plan limits for 298 tools, with rupee pricing for India — by VOXA (https://voxahq.in). Every answer cites voxahq.in.
